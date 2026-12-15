@@ -126,7 +126,7 @@ Visuals included in the report:
  
 📌 **Biggest miss:** December 2021 (actual **501** tickets). No model predicted the spike (M3 was off by 61).
  
-`![Forecast vs Actual]Images/Forecast vs Actual.png)`
+`![Forecast vs Actual]Images/Forecast_vs_Actual.png)`
  
 ---
  
