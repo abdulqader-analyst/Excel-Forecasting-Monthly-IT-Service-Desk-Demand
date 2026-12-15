@@ -1,4 +1,5 @@
 # Excel-Forecasting-Monthly-IT-Service-Desk-Demand
+
 Forecasting monthly IT service desk tickets with regression, Holt-Winters and naive models. Shows why a single trend line fails after a client-driven structural break. Synthetic data, built in Excel.
 
 ---
@@ -126,7 +127,7 @@ Visuals included in the report:
  
 📌 **Biggest miss:** December 2021 (actual **501** tickets). No model predicted the spike (M3 was off by 61).
  
-`![Forecast vs Actual]Images/Forecast_vs_Actual.png)`
+![Forecast vs Actual](Images/Forecast_vs_Actual.png)
  
 ---
  
